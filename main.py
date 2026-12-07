@@ -1,4 +1,8 @@
-"""Hundred-Play Pitch Jam entry: writes one four-line game pitch."""
+"""Blink Museum: a four-line pitch for a blink-driven portrait-thief game.
+
+Writes the pitch to /output/entry.txt, falling back to ./output/entry.txt
+when /output is not writable.
+"""
 
 from pathlib import Path
 
