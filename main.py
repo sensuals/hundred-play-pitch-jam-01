@@ -3,10 +3,10 @@
 from pathlib import Path
 
 PITCH = (
-    "Name: Last Lantern Ferry\n"
-    "Hook: You pilot a tiny ferry that carries one lit lantern across a dark river, and every crossing the current shuffles the rocks into a new maze.\n"
-    "Core loop: In the first 30 seconds you tap to paddle, dodge the first rock, catch a drifting spark to relight your lantern, and dock before it dies.\n"
-    "Why replay: Each run deals a new rock layout, spark route and passenger request, so the safe line you memorised stops working and a cleaner, faster crossing is always one run away.\n"
+    "Name: Blink Museum\n"
+    "Hook: Blink for prints; each blink grants the thief one swap among six, one decoy fork.\n"
+    "Core loop: In the first 30 seconds, six wake; guard one post-prints: trap bounces swaps, chalk dusts prints, bell rings exits. Worn-eye stamps true, others decoys; one slam/blink pre-drying, or re-blink: another swap/fork.\n"
+    "Why replay: Right slam reclaims: eyes/magnifier reads ink, nose/UV revives chalk prints, mouth/mirror rewinds swap, prints kept; pick one/blink. Rotating worn feature: re-blink hunts reclaim. Wrong slams tally per feature; two teach forging; forgeries printless. Eyes spring traps empty; nose wipes chalk; mouth rings decoys. Mirror drags trap along swaps. Night 100: ever-held vs tools; forks stack/blink; three right slams (eyes, nose, mouth) or lose your face."
 )
 
 
