@@ -1,4 +1,4 @@
-"""Blink Museum: a four-line pitch for a blink-driven portrait-thief game.
+"""Inherited Drop: a four-line pitch for an ordered-draft potion game.
 
 Writes the pitch to /output/entry.txt, falling back to ./output/entry.txt
 when /output is not writable.
